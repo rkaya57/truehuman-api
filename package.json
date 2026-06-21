@@ -1,0 +1,35 @@
+{
+  "name": "truehuman-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TrueHuman API MVP: human liveness and bot-risk scoring with hand and face tasks.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node --no-warnings --watch server/src/index.js",
+    "dev:web": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node --no-warnings server/src/index.js",
+    "seed": "node --no-warnings server/scripts/seed.js"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.35",
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "express-rate-limit": "8.5.2",
+    "helmet": "8.2.0",
+    "lucide-react": "1.21.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.2.0",
+    "concurrently": "10.0.3",
+    "vite": "7.3.5"
+  }
+}
